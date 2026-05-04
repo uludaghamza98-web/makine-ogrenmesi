@@ -1,4 +1,4 @@
-# makine-renmesi
+# makine-ogrenmesi
 göğüs kanseri
 ## Proje Özeti
 
